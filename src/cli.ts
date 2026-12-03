@@ -55,7 +55,7 @@ export async function main(args = process.argv.slice(2)): Promise<number> {
     return 2;
   }
   if (options === 'help') {console.log(HELP); return 0;}
-  if (options === 'version') {console.log('1.1.0'); return 0;}
+  if (options === 'version') {console.log('1.1.2'); return 0;}
   try {
     const result = await scanProject(resolve(options.path), {outdated: !options.skipOutdated, timeoutMs: options.timeoutMs});
     console.log(report(result, options.format, options.failOn));

@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.2] - 2026-12-03
+
+- Align GitHub release with main, development dependency updates, documentation and CLI version output.
+- No intended change to scanning behavior.
+
 ## 1.1.0 — 2026-10-31
 
 - Scanner npm funcional via npm audit --json com limiar configurável.
