@@ -1,5 +1,11 @@
 # DepScanX — Dependency Security Scanner
 
+> **Versionamento:** a versão do pacote é a indicada em `package.json` e na release oficial. O comando `--version` da CLI ainda contém o literal histórico `1.1.0`; não o utilize para identificar a release instalada.
+
+
+[![Release](https://img.shields.io/github/v/release/felipewatter/depscanx)](https://github.com/felipewatter/depscanx/releases/latest)
+
+
 [![CI](https://github.com/felipewatter/depscanx/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/depscanx/actions/workflows/ci.yml)
 
 CLI de auditoria de dependências **Node.js/npm**, em TypeScript. Integra **npm audit** para verificar pacotes afetados por avisos de segurança conhecidos e **npm outdated** para identificar versões desatualizadas. Não instala dependências do projeto-alvo nem aplica correções automaticamente.
