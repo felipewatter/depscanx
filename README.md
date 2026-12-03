@@ -1,5 +1,8 @@
 # DepScanX — Dependency Security Scanner
 
+> **Versionamento:** a versão do pacote é a indicada em `package.json` e na release oficial. O comando `--version` da CLI ainda contém o literal histórico `1.1.0`; não o utilize para identificar a release instalada.
+
+
 [![Release](https://img.shields.io/github/v/release/felipewatter/depscanx)](https://github.com/felipewatter/depscanx/releases/latest)
 
 

@@ -2,7 +2,7 @@
 
 ## [1.1.2] - 2026-12-03
 
-- Align GitHub release with main, development dependency updates, documentation and CLI version output.
+- Align GitHub release with main, development dependency updates, documentation and version metadata. The historical CLI version output remains unchanged and is documented.
 - No intended change to scanning behavior.
 
 ## 1.1.0 — 2026-10-31
